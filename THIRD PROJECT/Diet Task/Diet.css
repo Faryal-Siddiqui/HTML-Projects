@@ -1,0 +1,133 @@
+#bg{
+    background-color: #f3ea95;
+}
+.text{
+    color:black;
+    margin-top:20px;
+    text-align:center;
+}
+#container{
+    display: flex;
+}
+.box1{
+    background-color: #63d131;
+    border: 2px solid brown;
+    margin-left: 150px;
+    padding :10px;
+    width:300px;
+    height:7px;
+    text-align: center;
+}
+.box2{
+    background-color: #b89e0b;
+    border: 2px solid brown;
+    margin-left: 2px;
+    padding :10px;
+    width:300px;
+    height:7px;
+    text-align: center;
+}
+.box3{
+    background-color: #53d4eb;
+    border: 2px solid brown;
+    margin-left: 2px;
+    padding :10px;
+    width:300px;
+    height:7px;
+    text-align: center;
+}
+.containerr{
+    display: flex;
+}
+.b1{
+  
+}
+.b2{
+    width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+   margin-top: 1px;
+}
+.b3{
+    width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+    margin-top: 1px;
+ 
+}
+.con{
+    display: flex;
+}
+.bo1{
+     width:300px;
+    margin-left: 150px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    margin-top: 1px;
+    text-align: center;
+    padding:10px;
+}
+.bo2{
+    width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+   margin-top: 1px;
+}
+.bo3{
+     width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+    margin-top: 1px;
+    
+}
+#far{
+    display: flex;
+}
+.b1{
+ width:300px;
+    margin-left: 150px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    margin-top: 1px;
+    text-align: center;
+    padding:10px;
+}
+.b2{
+     width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+   margin-top: 1px;
+}
+.b3{
+    width:300px;
+    margin-left: 2px;
+    height:120px;
+    background-color: white;
+    border:2px solid brown;
+    padding:10px;
+    list-style-position:outside;
+    margin-top: 1px;
+    
+}
